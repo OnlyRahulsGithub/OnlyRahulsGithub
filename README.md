@@ -38,7 +38,7 @@ PHP, REST APIs, Web Serial API
 MySQL, PostgreSQL
 
 **Tools & Platforms**
-Git, GitHub, Figma, Canva, Vite, WordPress
+Git, GitHub, VS Code, Figma, Canva, Vite, WordPress, Hostinger
 
 **Domain Knowledge**
 GPS Integration, OBD-II Telemetry, Real-Time Dashboards, Live Video Streaming, UI/UX Design
